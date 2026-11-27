@@ -1,0 +1,5 @@
+# 临时调试截图、日志与构建缓存
+_build/
+*.log
+.DS_Store
+Thumbs.db
