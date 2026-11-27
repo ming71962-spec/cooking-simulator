@@ -63,6 +63,7 @@ nav{
   border-radius:5px; box-shadow:inset 0 0 0 1.5px rgba(248,242,228,.55), 0 2px 6px rgba(176,58,46,.35);
   line-height:1;
 }
+.kai{font-family:'KaiTi','STKaiti','Noto Serif SC',serif; font-weight:700}
 .brand .seal{width:38px;height:38px;font-size:24px}
 .brand b{font-family:var(--disp); font-size:25px; font-weight:400; letter-spacing:2px}
 .brand small{display:block; font-size:10.5px; color:var(--ink-3); letter-spacing:3px; font-family:var(--body)}
@@ -655,7 +656,7 @@ body.modal-open{overflow:hidden}
 </section>
 
 <section class="view" id="view-pick" aria-label="选择食材">
-  <div class="view-head rv"><button class="vback" id="pickBack" aria-label="返回">‹</button><span class="seal">料</span><div><h2>冰箱里有什么</h2><div class="sub">点选家里现成的食材 · 已选 <b id="pkCnt">0</b> 样</div></div><span class="sp"></span><span class="hint">第一步 · 勾食材</span></div>
+  <div class="view-head rv"><button class="vback" id="pickBack" aria-label="返回">‹</button><span class="seal kai">料</span><div><h2>冰箱里有什么</h2><div class="sub">点选家里现成的食材 · 已选 <b id="pkCnt">0</b> 样</div></div><span class="sp"></span><span class="hint">第一步 · 勾食材</span></div>
   <div class="pick-body rv">
     <div id="pantryPick">
       <div class="pantry-h"><h3>冰箱里有什么</h3><span class="cnt" id="pantryCnt"></span></div>
@@ -1596,7 +1597,7 @@ function setMode(m,quiet){
   document.getElementById("diffCtl").style.display=(m==="prep")?"":"none";
   document.getElementById("dietCtl").style.display=(m==="prep")?"":"none";
   const dt=document.getElementById("diceTxt");if(dt)dt.textContent=(m==="prep")?"随机一桌":"随机冰箱";
-  document.getElementById("fire").textContent=(m==="prep")?"开火 · 照单备菜":"开火 · 看料下锅";
+  document.getElementById("fire").innerHTML=(m==="prep")?"开火 · 照单备菜":"开火 · 看<span class='kai'>料</span>下锅";
   document.getElementById("mapBack").textContent=(m==="pantry")?"‹ 回食材":"‹ 回首页";
   document.getElementById("mapStep").textContent=(m==="pantry")?"第二步 · 定菜系":"第一步 · 定菜系";
   document.getElementById("menuStep").textContent=(m==="pantry")?"第三步 · 配菜单":"第二步 · 配菜单";
